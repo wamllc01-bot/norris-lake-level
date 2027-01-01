@@ -1,10 +1,10 @@
 {
   "lake": "Norris",
-  "elevation": 999.51,
-  "date": "2026-12-31",
-  "observed": "Thursday, December 31, 2026 11:00:00 AM",
+  "elevation": 999.57,
+  "date": "2027-01-01",
+  "observed": "Friday, January 1, 2027 9:00:00 AM",
   "full_pool": 1020.0,
-  "below_full_pool": 20.49,
+  "below_full_pool": 20.43,
   "source": "norrislakenews.com",
-  "updated": "2026-12-31T19:54:33+00:00"
+  "updated": "2027-01-01T19:55:41+00:00"
 }
